@@ -44,10 +44,6 @@ python main.py
 
 Sinta-se à vontade para abrir issues ou pull requests com correções, melhorias ou novos recursos.
 
-## Licença
-
-Adicione uma licença se desejar — por exemplo, MIT.
-
 ## Contato
 
 Se quiser entrar em contato, abra uma issue no repositório.
